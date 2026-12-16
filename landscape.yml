@@ -10,7 +10,7 @@ categories:
           - item:
             name: BWI GmbH (member)
             homepage_url: https://bwi.de/
-            logo: bwi_gmbh.svg
+            logo: bwi_gmbh_member.svg
             description: Wir sorgen für die digitale Zukunftsfähigkeit unseres Landes
             twitter: https://twitter.com/BWI_IT
             extra:
@@ -18,7 +18,7 @@ categories:
           - item:
             name: SAP SE (member)
             homepage_url: https://sap.com/
-            logo: sap_se.svg
+            logo: sap_se_member.svg
             description: Founded in 1972, As a market leader in enterprise application software, SAP helps companies of all sizes and industries run better. From back office to boardroom, warehouse to storefront, desktop to mobile device, SAP empowers people and organizations to work together more efficiently and uses business insight more effectively to stay ahead of the competition. SAP applications and services enable more than 253,500 customers to operate profitably, adapt continuously, and grow sustainably.
             crunchbase: https://www.crunchbase.com/organization/sap
             twitter: https://twitter.com/SAP
@@ -27,7 +27,7 @@ categories:
           - item:
             name: Schwarz Digits Cloud GmbH & Co. KG (member)
             homepage_url: https://stackit.de/
-            logo: schwarz_digits_cloud_gmbh_co.svg
+            logo: schwarz_digits_cloud_gmbh_co_kg_member.svg
             description: Für komplexe IT-Infrastrukturen und skalierbare Cloud-Lösungen ist STACKIT Ihr perfekter Partner. Unsere IaaS & PaaS Services erfüllen dabei zu 100% europäische DSGVO-Datenschutzstandards! Jetzt Beta-Version testen!
             twitter: https://twitter.com/stackitcloud
             extra:
@@ -35,7 +35,7 @@ categories:
           - item:
             name: T-Systems International GmbH (member)
             homepage_url: https://t-systems.com/
-            logo: t_systems_international_gmbh.svg
+            logo: t_systems_international_gmbh_member.svg
             description: T-Systems was founded in 2000, when Deutsche Telekom acquired a 50.1% stake of debis Systemhaus, one of the largest IT services companies in Germany at the time. Most of Deutsche Telekom's existing service and IT businesses were then merged and incorporated under the control of one single company, the newly founded T-Systems. In 2001 T-System's headquarters were moved from Bonn to Frankfurt. In 2002 the remaining 49.9% share of debis Systemhaus was acquired and fully incorporated into T-Systems.
             crunchbase: https://www.crunchbase.com/organization/t-systems
             twitter: https://twitter.com/tsystemscom
@@ -47,7 +47,7 @@ categories:
           - item:
             name: 23 Technologies GmbH (member)
             homepage_url: https://23technologies.cloud/
-            logo: 23_technologies_gmbh.svg
+            logo: 23_technologies_gmbh_member.svg
             description: 23 Technologies GmbH
             crunchbase: https://www.crunchbase.com/organization/23-technologies
             twitter: https://twitter.com/23t10s
@@ -56,14 +56,23 @@ categories:
           - item:
             name: ape factory (member)
             homepage_url: https://apefactory.com/
-            logo: ape_factory.svg
+            logo: ape_factory_member.svg
             description: Helps enterprises in their digital transformation by combining Cloud Native architecture, Data Engineering  and Agile Methodology.
             extra:
               linkedin_url: https://www.linkedin.com/company/ape-factory-gmbh
           - item:
+            name: B1 Systems GmbH (member)
+            homepage_url: https://b1-systems.de/
+            logo: b1_systems_gmbh_member.svg
+            description: Osterfeldstra��_��_e 7, 85088 Vohburg an der Donau, Germany
+            crunchbase: https://www.crunchbase.com/organization/b1-systems-gmbh
+            twitter: https://twitter.com/b1systems
+            extra:
+              linkedin_url: https://www.linkedin.com/company/b1systems
+          - item:
             name: Cloudogu GmbH (member)
             homepage_url: https://cloudogu.com/
-            logo: cloudogu_gmbh.svg
+            logo: cloudogu_gmbh_member.svg
             description: Open source software development infrastructure
             twitter: https://twitter.com/cloudogu
             extra:
@@ -71,7 +80,7 @@ categories:
           - item:
             name: CLYSO GmbH (member)
             homepage_url: https://clyso.com/
-            logo: clyso_gmbh.svg
+            logo: clyso_gmbh_member.svg
             description: |-
               Founded in 2010, CLYSO is a German company with headquarters in Munich, dedicated to Cloud Computing. We specialize in building highly scalable and globally distributed cloud environments, offering the deep expertise needed to design, build, deploy, and operate comprehensive solutions. Our core focus spans the IaaS, PaaS, and SaaS layers, and we actively use open-source technology to minimize risks related to IT security, licensing costs, and technical bottlenecks. Our competence is tangible through our leading role in the Ceph community. We hold key roles like Performance Lead and Executive Board Member of the Ceph Foundation, and our team includes Ceph Ambassadors for the DACH region, India, and France. With over 2,700 commits, our developers are major contributors to the Ceph codebase, proving we are co-creators of the technology, not just users.
               We are the only Platinum member of the Ceph Foundation with a commercial support model focused on the entire Ceph ecosystem, which guarantees maximum flexibility and the right partnership for any challenge. Our employees have completed over 500 successful Ceph projects, handling a vast range of use cases. Our work is also recognized in academia; our Ceph implementation at GWDG achieved a top ranking in the renowned IO500 list, demonstrating our ability to deliver outstanding performance in the most demanding environments.
@@ -85,14 +94,19 @@ categories:
           - item:
             name: Cyberus Technology (member)
             homepage_url: https://cyberus-technology.de/
-            logo: cyberus_technology.svg
+            logo: cyberus_technology_member.svg
             description: Cyberus Technology provides virtualization, Linux engineering, test automation, and embedded Linux services. Their flagship product, Cyberus KronoCore, ensures uninterrupted operation of legacy software on modern hardware, bridging the gap between old ...
             extra:
               linkedin_url: https://www.linkedin.com/company/cyberus-technology
           - item:
+            name: DEED Consulting (member)
+            homepage_url: https://deedcon.de/
+            logo: deed_consulting_member.svg
+            description: DEED Consulting GmbH offers IT consulting, solutions, and partnership services, guiding clients through projects with expertise in software development, AI, and document management for competitive advantages.
+          - item:
             name: Elastx AB (member)
             homepage_url: https://elastx.se/
-            logo: elastx_ab.svg
+            logo: elastx_ab_member.svg
             description: The Swedish cloud platform for business critical services and sensitive data.
             crunchbase: https://www.crunchbase.com/organization/elastx
             twitter: https://twitter.com/elastx
@@ -101,7 +115,7 @@ categories:
           - item:
             name: Giant Swarm GmbH (member)
             homepage_url: https://giantswarm.io/
-            logo: giant_swarm_gmbh.svg
+            logo: giant_swarm_gmbh_member.svg
             description: |-
               Developers use Giant Swarm to easily deploy, run, and scale their applications as well as easily collaborate on and share their infrastructure stacks with the community. 
               Most of Giant Swarm's team is located in Cologne, Germany, while we also have team members located in the U.K., Netherlands, France, and Spain.
@@ -148,7 +162,7 @@ categories:
           - item:
             name: Kubermatic GmbH (member)
             homepage_url: https://kubermatic.com/
-            logo: kubermatic_gmbh.svg
+            logo: kubermatic_gmbh_member.svg
             description: As the Top 5 corporate committer to the Kubernetes Project in 2019, Kubermatic develops Kubermatic Kubernetes Platform to accelerate the cloud native transformation. Leading enterprises including Lufthansa, Bosch, Siemens, and T-Systems trust Kubermatic on their cloud native journey. Contact us.
             crunchbase: https://www.crunchbase.com/organization/loodse-gmbh
             twitter: https://twitter.com/Kubermatic
@@ -157,7 +171,7 @@ categories:
           - item:
             name: Liquid Reply (member)
             homepage_url: https://liquidreply.com/
-            logo: liquid_reply.svg
+            logo: liquid_reply_member.svg
             description: Reply is a company specialized in designing and implementing innovative solutions in the Digital Services, Technology and Consulting fields.
             crunchbase: https://www.crunchbase.com/organization/liquid-reply
             twitter: https://twitter.com/Reply_UK
@@ -166,7 +180,7 @@ categories:
           - item:
             name: mogenius (member)
             homepage_url: https://mogenius.com/
-            logo: mogenius.svg
+            logo: mogenius_member.svg
             description: mogenius is your all-in-one cloud to host and run any application, with managed Kubernetes, CI/CD, and CDN by Cloudflare.
             crunchbase: https://www.crunchbase.com/organization/mogenius
             twitter: https://twitter.com/mogenius
@@ -175,12 +189,12 @@ categories:
           - item:
             name: Nearby Computing (member)
             homepage_url: https://nearbycomputing.com/
-            logo: nearby_computing.svg
+            logo: nearby_computing_member.svg
             description: 'Nearby Computing: Revolutionizing network management with cutting-edge automation for Telcos & Enterprises.'
           - item:
             name: plusserver (member)
             homepage_url: https://plusserver.com/
-            logo: plusserver.svg
+            logo: plusserver_member.svg
             description: plusserver
             crunchbase: https://www.crunchbase.com/organization/plusserver
             twitter: https://twitter.com/PlusServer
@@ -189,7 +203,7 @@ categories:
           - item:
             name: SUSE LLC (member)
             homepage_url: https://suse.com/
-            logo: suse_llc.svg
+            logo: suse_llc_member.svg
             description: SUSE provides businesses with software solutions. Some solutions they offer include data analytics, cloud management, infrastructure facilitation, and more.
             crunchbase: https://www.crunchbase.com/organization/suse
             twitter: https://twitter.com/SUSE
@@ -198,7 +212,7 @@ categories:
           - item:
             name: SVA System Vertrieb Alexander GmbH (member)
             homepage_url: https://sva.de/
-            logo: sva_system_vertrieb_alexander_gmbh.svg
+            logo: sva_system_vertrieb_alexander_gmbh_member.svg
             description: SVA System Vertrieb Alexander GmbH - Ihr Partner für IT-Lösungen ist einer der führenden System-Integratoren Deutschlands im Bereich DataCenter-Infrastruktur.
             crunchbase: https://www.crunchbase.com/organization/sva
             twitter: https://twitter.com/SvaGmbh
@@ -207,7 +221,7 @@ categories:
           - item:
             name: x-cellent technologies GmbH (member)
             homepage_url: https://x-cellent.com/
-            logo: x_cellent_technologies_gmbh.svg
+            logo: x_cellent_technologies_gmbh_member.svg
             description: x-cellent technologies GmbH is an IT consultancy based in Munich. We build open cloud environments with metal-stack.io as foundation.
             crunchbase: https://www.crunchbase.com/organization/x-cellent-technologies
             twitter: https://twitter.com/xcellent_muc
@@ -219,13 +233,13 @@ categories:
           - item:
             name: Deutsche Bundesbank (member)
             homepage_url: https://bundesbank.de/
-            logo: deutsche_bundesbank.svg
+            logo: deutsche_bundesbank_member.svg
             description: The Deutsche Bundesbank is the central bank of the Federal Republic of Germany, focusing on monetary policy within the Eurosystem. It supports the transition to a low carbon economy and offers a unique perspective on money through its Money Museum. Add...
             crunchbase: https://www.crunchbase.com/organization/deutsche-bundesbank
           - item:
             name: Fraunhofer-Institut für Software- und Systemtechnik ISST (member)
             homepage_url: https://isst.fraunhofer.de/
-            logo: fraunhofer_institut_fur_software_und_systemtechnik_isst.svg
+            logo: fraunhofer_institut_fur_software_und_systemtechnik_isst_member.svg
             description: Die Fraunhofer-Gesellschaft mit Sitz in Deutschland ist die weltweit führende Organisation für anwendungsorientierte Forschung. Mit ihrer Fokussierung auf zukunftsrelevante Schlüsseltechnologien sowie auf die Verwertung der Ergebnisse in Wirtschaft und...
             crunchbase: https://www.crunchbase.com/organization/fraunhofer-gesellschaft
             twitter: https://twitter.com/Fraunhofer
@@ -234,14 +248,14 @@ categories:
           - item:
             name: SBA Research (member)
             homepage_url: https://sba-research.org/
-            logo: sba_research.svg
+            logo: sba_research_member.svg
             description: SBA Research is a leading research center in Austria that specializes in Information Security, providing advanced research and consulting services in the field of IT security.
             extra:
               linkedin_url: https://www.linkedin.com/company/secure-business-austria
           - item:
             name: TNO, the Netherlands Organisation for Applied Scientific Research (member)
             homepage_url: https://tno.nl/
-            logo: tno_the_netherlands_organisation_for_applied_scientific_research.svg
+            logo: tno_the_netherlands_organisation_for_applied_scientific_research_member.svg
             description: TNO connects people and knowledge to create innovations that boost the competitive strength of industry and the well-being of society in a sustainable way.
             crunchbase: https://www.crunchbase.com/organization/tno
             twitter: https://twitter.com/TNO_nieuws
@@ -280,7 +294,7 @@ categories:
             homepage_url: https://cobaltcore.dev/
             logo: cobaltcore.svg
             description: CobaltCore is an opinionated OpenStack distribution that builds upon IronCore's foundation to support non-cloud-native workloads, offering enhanced features like a micro-frontend self-service portal, advanced scheduling, and offering enhanced features and seamless integration with other components.
-            repo_url: https://github.com/cobaltcore-dev/cortex
+            repo_url: https://github.com/cobaltcore-dev/gardenlinux
             license: Apache-2.0
             crunchbase: https://www.crunchbase.com/organization/neonephos
             extra:
@@ -297,11 +311,9 @@ categories:
               annotations:
                 project_org: https://github.com/cobaltcore-dev
             additional_repos:
+              - repo_url: https://github.com/cobaltcore-dev/cortex
+              - repo_url: https://github.com/cobaltcore-dev/steering
               - repo_url: https://github.com/cobaltcore-dev/aurora-dashboard
-              - repo_url: https://github.com/cobaltcore-dev/openstack-nix
-              - repo_url: https://github.com/cobaltcore-dev/kvm-node-agent
-              - repo_url: https://github.com/cobaltcore-dev/openstack-hypervisor-operator
-              - repo_url: https://github.com/cobaltcore-dev/docs
           - item:
             name: Gardener
             homepage_url: https://gardener.cloud/
@@ -376,8 +388,7 @@ categories:
               - repo_url: https://github.com/cloudoperators/greenhouse-extensions
               - repo_url: https://github.com/cloudoperators/juno
               - repo_url: https://github.com/cloudoperators/heureka
-              - repo_url: https://github.com/cloudoperators/shoot-grafter
-              - repo_url: https://github.com/cloudoperators/repo-guard
+              - repo_url: https://github.com/cloudoperators/steering
           - item:
             name: IronCore
             homepage_url: https://ironcore.dev/
@@ -449,8 +460,7 @@ categories:
                   url: https://lfx-cdn-prod.s3.us-east-1.amazonaws.com/project-artifacts/luigi/luigi_Charter.pdf?v=1764684321725
               annotations:
                 project_org: https://github.com/luigi-project
-            additional_repos:
-              - repo_url: https://github.com/luigi-project/samples
+            additional_repos: []
           - item:
             name: Open Component Model
             homepage_url: https://ocm.software/
@@ -614,10 +624,7 @@ categories:
                   url: https://lfx-cdn-prod.s3.us-east-1.amazonaws.com/project-artifacts/platform-mesh/platform-mesh_Charter.pdf?v=1761931750006
               annotations:
                 project_org: https://github.com/platform-mesh
-            additional_repos:
-              - repo_url: https://github.com/platform-mesh/portal
-              - repo_url: https://github.com/platform-mesh/provider-quickstart
-              - repo_url: https://github.com/platform-mesh/platform-mesh.github.io
+            additional_repos: []
           - item:
             name: Thalamus
             homepage_url: https://cobaltcore-dev.github.io/thalamus/main/
