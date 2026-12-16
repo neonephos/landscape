@@ -3,7 +3,7 @@ name: Build Landscape from LFX
 on:
   workflow_dispatch:
   schedule:
-  - cron: "0 4 * * *" # adjust to the time 1 hour before the landscape itself is rebuilt daily.
+  - cron: "0 9 * * *"
 
 permissions: {}
 
