@@ -3,7 +3,7 @@ name: Build Landscape from LFX
 on:
   workflow_dispatch:
   schedule:
-  - cron: "0 9 * * *"
+  - cron: "0 4 * * *" # adjust to the time 1 hour before the landscape itself is rebuilt daily.
 
 permissions: {}
 
@@ -18,10 +18,15 @@ jobs:
       contents: write
       pull-requests: write
     steps:
-      - uses: jmertic/lfx-landscape-tools@5a8f7d6cfe7b7659fb008a74ff3f2eb49039c0e2 # 20261124
+      - uses: actions/create-github-app-token@bcd2ba49218906704ab6c1aa796996da409d3eb1 # v3.2.0
+        id: app-token
+        with:
+          client-id: ${{ vars.APP_CLIENT_ID }}
+          private-key: ${{ secrets.APP_PRIVATE_KEY }}
+      - uses: jmertic/lfx-landscape-tools@d4ff79ba4b5eb144ed49f90a2b9daa6117ff3aa1 # 20261204
         with:
           project_processing: rebuild
         env:
-          token: ${{ secrets.GITHUB_TOKEN }}
           repository: ${{ github.repository }}
           ref: ${{ github.ref }}
+          token: ${{ steps.app-token.outputs.token }}
