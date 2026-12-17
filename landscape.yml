@@ -64,7 +64,7 @@ categories:
             name: B1 Systems GmbH (member)
             homepage_url: https://b1-systems.de/
             logo: b1_systems_gmbh_member.svg
-            description: Osterfeldstra��_��_e 7, 85088 Vohburg an der Donau, Germany
+            description: B1 Systems supports companies and authorities in setting up their IT securely, sustainably, and independently – from conception through implementation to reliable operation. Since 2004, we have been supporting our clients with open-source expertise, consulting, training, and long-term support on the path to greater digital sovereignty.
             crunchbase: https://www.crunchbase.com/organization/b1-systems-gmbh
             twitter: https://twitter.com/b1systems
             extra:
@@ -294,7 +294,7 @@ categories:
             homepage_url: https://cobaltcore.dev/
             logo: cobaltcore.svg
             description: CobaltCore is an opinionated OpenStack distribution that builds upon IronCore's foundation to support non-cloud-native workloads, offering enhanced features like a micro-frontend self-service portal, advanced scheduling, and offering enhanced features and seamless integration with other components.
-            repo_url: https://github.com/cobaltcore-dev/gardenlinux
+            repo_url: https://github.com/cobaltcore-dev/cortex
             license: Apache-2.0
             crunchbase: https://www.crunchbase.com/organization/neonephos
             extra:
@@ -311,9 +311,11 @@ categories:
               annotations:
                 project_org: https://github.com/cobaltcore-dev
             additional_repos:
-              - repo_url: https://github.com/cobaltcore-dev/cortex
-              - repo_url: https://github.com/cobaltcore-dev/steering
               - repo_url: https://github.com/cobaltcore-dev/aurora-dashboard
+              - repo_url: https://github.com/cobaltcore-dev/openstack-nix
+              - repo_url: https://github.com/cobaltcore-dev/kvm-node-agent
+              - repo_url: https://github.com/cobaltcore-dev/openstack-hypervisor-operator
+              - repo_url: https://github.com/cobaltcore-dev/docs
           - item:
             name: Gardener
             homepage_url: https://gardener.cloud/
@@ -385,10 +387,11 @@ categories:
               annotations:
                 project_org: https://github.com/cloudoperators
             additional_repos:
+              - repo_url: https://github.com/cloudoperators/greenhouse-helm
+              - repo_url: https://github.com/cloudoperators/greenhouse-mcp
               - repo_url: https://github.com/cloudoperators/greenhouse-extensions
-              - repo_url: https://github.com/cloudoperators/juno
-              - repo_url: https://github.com/cloudoperators/heureka
-              - repo_url: https://github.com/cloudoperators/steering
+              - repo_url: https://github.com/cloudoperators/rootstock
+              - repo_url: https://github.com/cloudoperators/shoot-grafter
           - item:
             name: IronCore
             homepage_url: https://ironcore.dev/
@@ -460,7 +463,8 @@ categories:
                   url: https://lfx-cdn-prod.s3.us-east-1.amazonaws.com/project-artifacts/luigi/luigi_Charter.pdf?v=1764684321725
               annotations:
                 project_org: https://github.com/luigi-project
-            additional_repos: []
+            additional_repos:
+              - repo_url: https://github.com/luigi-project/samples
           - item:
             name: Open Component Model
             homepage_url: https://ocm.software/
@@ -624,7 +628,10 @@ categories:
                   url: https://lfx-cdn-prod.s3.us-east-1.amazonaws.com/project-artifacts/platform-mesh/platform-mesh_Charter.pdf?v=1761931750006
               annotations:
                 project_org: https://github.com/platform-mesh
-            additional_repos: []
+            additional_repos:
+              - repo_url: https://github.com/platform-mesh/portal
+              - repo_url: https://github.com/platform-mesh/provider-quickstart
+              - repo_url: https://github.com/platform-mesh/platform-mesh.github.io
           - item:
             name: Thalamus
             homepage_url: https://cobaltcore-dev.github.io/thalamus/main/
